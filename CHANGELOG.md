@@ -1,3 +1,5 @@
+## [412.5.170](https://github.com/RouHim/disCoverJ/compare/412.5.169...412.5.170) (2026-12-04)
+
 ## [412.5.169](https://github.com/RouHim/disCoverJ/compare/412.5.168...412.5.169) (2026-11-27)
 
 ## [412.5.168](https://github.com/RouHim/disCoverJ/compare/412.5.167...412.5.168) (2026-11-16)
